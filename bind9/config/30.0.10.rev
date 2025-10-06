@@ -1,0 +1,9 @@
+$TTL 8h
+@ IN SOA ns1.cyc.internal. hostmaster.cyc.internal. (
+                          2022070601 ; serial number
+                          1d         ; refresh period
+                          3h         ; retry period
+                          3d         ; expire time
+                          3h )       ; minimum TTL
+
+                  IN NS   ns1.cyc.internal.

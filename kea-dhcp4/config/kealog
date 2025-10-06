@@ -1,0 +1,17 @@
+● kea-dhcp-ddns.service - Kea DHCP-DDNS Service
+     Loaded: loaded (/usr/lib/systemd/system/kea-dhcp-ddns.service; disabled; preset: disabled)
+     Active: active (running) since Thu 2025-10-02 13:38:20 -03; 2min 36s ago
+ Invocation: 6b4e843e69a14b609a20c10d29113e06
+       Docs: man:kea-dhcp-ddns(8)
+   Main PID: 148491 (kea-dhcp-ddns)
+      Tasks: 5 (limit: 10211)
+     Memory: 1.8M (peak: 6.4M)
+        CPU: 14ms
+     CGroup: /system.slice/kea-dhcp-ddns.service
+             └─148491 /usr/sbin/kea-dhcp-ddns -c /etc/kea/kea-dhcp-ddns.conf
+
+Oct 02 13:38:20 localhost.localdomain systemd[1]: Started kea-dhcp-ddns.service - Kea DHCP-DDNS Service.
+Oct 02 13:38:20 localhost.localdomain kea-dhcp-ddns[148491]: 2025-10-02 13:38:20.187 INFO  [kea-dhcp-ddns.dctl/148491.140299444380800] DCTL_STARTING DhcpDdns starting, pid: 148491, version: 3.0.1 (stable)
+Oct 02 13:38:20 localhost.localdomain kea-dhcp-ddns[148491]: INFO  COMMAND_ACCEPTOR_START Starting to accept connections via unix domain socket bound to /var/run/kea/kea-ddns-ctrl-socket
+Oct 02 13:38:20 localhost.localdomain kea-dhcp-ddns[148491]: INFO  DCTL_CONFIG_COMPLETE server has completed configuration: listening on 127.0.0.1, port 53001, using UDP
+Oct 02 13:38:20 localhost.localdomain kea-dhcp-ddns[148491]: INFO  DHCP_DDNS_STARTED Kea DHCP-DDNS server version 3.0.1 started

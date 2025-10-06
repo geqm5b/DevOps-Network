@@ -1,0 +1,10 @@
+$ORIGIN .
+$TTL 28800	; 8 hours
+10.0.10.in-addr.arpa	IN SOA	ns1.cyc.internal. hostmaster.cyc.internal. (
+				2022070607 ; serial
+				86400      ; refresh (1 day)
+				10800      ; retry (3 hours)
+				259200     ; expire (3 days)
+				10800      ; minimum (3 hours)
+				)
+			NS	ns1.cyc.internal.
